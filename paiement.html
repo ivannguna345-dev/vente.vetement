@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Paiement</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<nav>
+		<a href="index.html">Acceuil</a>
+		<a href="produitsgen.html">Produits</a>
+	</nav>
+	<h2>Paiement sécurisé</h2>
+	<p>Total à payer : <strong
+		id="totalPrix"></strong></p>
+		<form onsubmit="effectuerPaiement(event)">
+			<h3>Informations personnelles</h3>
+			<input type="text" id="nom"
+			placeholder="Nom complet" required>
+			<input type="text" id="adresse"
+			placeholder="adresse" required>
+
+			<h3>Informations Bancaires</h3>
+			<input type="text" id="carte"
+			placeholder="Numéro de carte"
+			maxlength="16" required>
+			<input type="text" id="expiration"
+			placeholder="MM/AA" required>
+			<input type="text" id="cvv"
+			placeholder="cvv" maxlength="3"required>
+
+			<button type="submit">Payer maintenant</button>
+			<div id="messagePaiement" class="message"></div>
+		</form>
+		<script src="script.js"></script>
+</body>
+</html>
